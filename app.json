@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Meeting Brief",
+    "slug": "meeting-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "bundleIdentifier": "com.portfolio.meetingassistant",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Record a clip for voluntary transcription.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "android": {
+      "package": "com.portfolio.meetingassistant",
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow recording for transcription."
+        }
+      ]
+    ]
+  }
+}

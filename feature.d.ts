@@ -1,0 +1,1 @@
+export const name:string,tagline:string,task:string,description:string,placeholder:string,seed:string;export function localReview(input:string):string;

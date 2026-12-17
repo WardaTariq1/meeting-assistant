@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {localReview} from '../feature.js';
+test('extracts explicit markers',()=>{const s=localReview('Decision: ship.\nAction: Alex will test.\nWho deploys?');assert.match(s,/Decisions/);assert.match(s,/Alex will test/);assert.match(s,/Who deploys/);});
